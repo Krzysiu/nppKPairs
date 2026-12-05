@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.3.1
+
+- Show all enabled flag states by default, including selection and whole-document scope, also when upgrading.
+- Show the scope flag first so it remains visible in narrow panels.
+- Added German and Spanish translations and named language choices in Settings.
+- Added an English translation catalogue and corrected the replacement-field translation.
+
 ## 0.3
 
 - Added ordered operations within a pair, with independent search modes and case sensitivity.

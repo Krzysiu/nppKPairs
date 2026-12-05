@@ -1,5 +1,5 @@
 msgid ""
-msgstr "Project-Id-Version: KPairs 0.2\nLanguage: pl\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\n"
+msgstr "Project-Id-Version: KPairs 0.3.1\nLanguage: pl\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\n"
 
 msgid " matches (preview)."
 msgstr " dopasowań (podgląd)."
@@ -358,8 +358,8 @@ msgstr "Usuń z ulubionych"
 msgid "Replace all"
 msgstr "Zamień wszystkie"
 
-msgid "Replace with (empty "
-msgstr " delete matches)=Zamień na (puste = usuń dopasowania)"
+msgid "Replace with (empty = delete matches)"
+msgstr "Zamień na (puste = usuń dopasowania)"
 
 msgid "Replacement completed, but statistics could not be saved."
 msgstr "Zamiana zakończona, ale nie udało się zapisać statystyk."

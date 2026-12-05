@@ -1,5 +1,5 @@
 msgid ""
-msgstr "Project-Id-Version: KPairs 0.2\nContent-Type: text/plain; charset=UTF-8\n"
+msgstr "Project-Id-Version: KPairs 0.3.1\nContent-Type: text/plain; charset=UTF-8\n"
 
 msgid " matches (preview)."
 msgstr ""
@@ -358,7 +358,7 @@ msgstr ""
 msgid "Replace all"
 msgstr ""
 
-msgid "Replace with (empty "
+msgid "Replace with (empty = delete matches)"
 msgstr ""
 
 msgid "Replacement completed, but statistics could not be saved."

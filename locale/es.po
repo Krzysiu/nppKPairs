@@ -1,0 +1,512 @@
+msgid ""
+msgstr "Project-Id-Version: KPairs 0.3.1\nLanguage: es\nContent-Type: text/plain; charset=UTF-8\n"
+
+msgid " matches (preview)."
+msgstr " coincidencias (vista previa)."
+
+msgid " replacements. Ctrl+Z to undo."
+msgstr " sustituciones. Ctrl+Z para deshacer."
+
+msgid "About"
+msgstr "Acerca de"
+
+msgid "About KPairs"
+msgstr "Acerca de KPairs"
+
+msgid "Action on double click"
+msgstr "Acción al hacer doble clic"
+
+msgid "Add"
+msgstr "Añadir"
+
+msgid "Add directory"
+msgstr "Añadir carpeta"
+
+msgid "Add to Favourites"
+msgstr "Añadir a favoritos"
+
+msgid "After: "
+msgstr "Después: "
+
+msgid "Automatic"
+msgstr "Automático"
+
+msgid "Background..."
+msgstr "Fondo..."
+
+msgid "Beep on complete"
+msgstr "Aviso sonoro al terminar"
+
+msgid "Before: "
+msgstr "Antes: "
+
+msgid "Calculating replacements..."
+msgstr "Calculando sustituciones..."
+
+msgid "Cancel"
+msgstr "Cancelar"
+
+msgid "Cannot access clipboard data."
+msgstr "No se puede acceder a los datos del portapapeles."
+
+msgid "Cannot allocate clipboard data."
+msgstr "No se puede reservar memoria para el portapapeles."
+
+msgid "Cannot copy report."
+msgstr "No se puede copiar el informe."
+
+msgid "Cannot create dialog."
+msgstr "No se puede crear el diálogo."
+
+msgid "Cannot create library panel."
+msgstr "No se puede crear el panel de la biblioteca."
+
+msgid "Cannot load licence."
+msgstr "No se puede cargar la licencia."
+
+msgid "Cannot locate plugin configuration directory."
+msgstr "No se encuentra la carpeta de configuración del complemento."
+
+msgid "Cannot open clipboard."
+msgstr "No se puede abrir el portapapeles."
+
+msgid "Cannot open directory picker."
+msgstr "No se puede abrir el selector de carpetas."
+
+msgid "Cannot open library file for writing."
+msgstr "No se puede abrir el archivo de la biblioteca para escribir."
+
+msgid "Cannot read import file, or file is too large."
+msgstr "No se puede leer el archivo de importación o es demasiado grande."
+
+msgid "Cannot read library file."
+msgstr "No se puede leer el archivo de la biblioteca."
+
+msgid "Cannot replace library file. Check directory permissions."
+msgstr "No se puede sustituir el archivo de la biblioteca. Comprueba los permisos de la carpeta."
+
+msgid "Cannot write library file."
+msgstr "No se puede escribir el archivo de la biblioteca."
+
+msgid "Case sensitivity"
+msgstr "Mayúsculas y minúsculas"
+
+msgid "Case-sensitive"
+msgstr "Distinguir mayúsculas y minúsculas"
+
+msgid "Close"
+msgstr "Cerrar"
+
+msgid "Colour..."
+msgstr "Color..."
+
+msgid "Copy report to clipboard"
+msgstr "Copiar informe al portapapeles"
+
+msgid "Date"
+msgstr "Fecha"
+
+msgid "Delete"
+msgstr "Eliminar"
+
+msgid "Delete this group? Its pairs will keep their current settings."
+msgstr "¿Eliminar este grupo? Sus pares conservarán su configuración actual."
+
+msgid "Delete this pair?"
+msgstr "¿Eliminar este par?"
+
+msgid "Description (search keywords / notes)"
+msgstr "Descripción (palabras clave / notas)"
+
+msgid "Directory"
+msgstr "Carpeta"
+
+msgid "Directory filter"
+msgstr "Filtro de carpeta"
+
+msgid "Display always"
+msgstr "Mostrar siempre"
+
+msgid "Display always shows default values too."
+msgstr "Mostrar siempre incluye los valores predeterminados."
+
+msgid "Duplicate"
+msgstr "Duplicar"
+
+msgid "Duplicate group identifier."
+msgstr "Identificador de grupo duplicado."
+
+msgid "Duplicate pair identifier."
+msgstr "Identificador de par duplicado."
+
+msgid "Edit"
+msgstr "Editar"
+
+msgid "Edit group"
+msgstr "Editar grupo"
+
+msgid "Edit pair"
+msgstr "Editar par"
+
+msgid "Exact directory"
+msgstr "Solo esta carpeta"
+
+msgid "Execute replace"
+msgstr "Ejecutar sustitución"
+
+msgid "Export JSON"
+msgstr "Exportar JSON"
+
+msgid "Export JSON..."
+msgstr "Exportar JSON..."
+
+msgid "Extended"
+msgstr "Extendido"
+
+msgid "Favourite"
+msgstr "Favorito"
+
+msgid "Favourites"
+msgstr "Favoritos"
+
+msgid "Filename filter"
+msgstr "Filtro de nombre de archivo"
+
+msgid "Filename mask"
+msgstr "Máscara de nombre de archivo"
+
+msgid "Find"
+msgstr "Buscar"
+
+msgid "Find and replace library for Notepad++"
+msgstr "Biblioteca de búsqueda y sustitución para Notepad++"
+
+msgid "Find must not be empty."
+msgstr "El texto de búsqueda no puede estar vacío."
+
+msgid "Flag Guide"
+msgstr "Guía de indicadores"
+
+msgid "Flag appearance"
+msgstr "Aspecto de los indicadores"
+
+msgid "Flag appearance..."
+msgstr "Aspecto de los indicadores..."
+
+msgid "Flag variant"
+msgstr "Variante del indicador"
+
+msgid "Gather usage statistics (local only; never sent)"
+msgstr "Recopilar estadísticas (solo locales; nunca se envían)"
+
+msgid "Generated with ChatGPT - GPT-6 Astra"
+msgstr "Generado con ChatGPT - GPT-6 Astra"
+
+msgid "Group"
+msgstr "Grupo"
+
+msgid "Group display"
+msgstr "Visualización de grupos"
+
+msgid "Group name"
+msgstr "Nombre del grupo"
+
+msgid "Group name must not be empty."
+msgstr "El nombre del grupo no puede estar vacío."
+
+msgid "Groups"
+msgstr "Grupos"
+
+msgid "Groups..."
+msgstr "Grupos..."
+
+msgid "Idea, requirements and interface: Krzysztof Blachnicki"
+msgstr "Idea, requisitos e interfaz: Krzysztof Blachnicki"
+
+msgid "Ignore case"
+msgstr "Ignorar mayúsculas y minúsculas"
+
+msgid "Import"
+msgstr "Importar"
+
+msgid "Import (simple format)"
+msgstr "Importar (formato sencillo)"
+
+msgid "Import JSON"
+msgstr "Importar JSON"
+
+msgid "Import JSON..."
+msgstr "Importar JSON..."
+
+msgid "Import as"
+msgstr "Importar como"
+
+msgid "Imported pairs: "
+msgstr "Pares importados: "
+
+msgid "Invalid flag appearance."
+msgstr "Aspecto de indicador no válido."
+
+msgid "Invalid library settings."
+msgstr "Configuración de biblioteca no válida."
+
+msgid "Invalid regular expression."
+msgstr "Expresión regular no válida."
+
+msgid "Invalid replacement expression."
+msgstr "Expresión de sustitución no válida."
+
+msgid "Invalid settings."
+msgstr "Configuración no válida."
+
+msgid "Invalid text encoding."
+msgstr "Codificación de texto no válida."
+
+msgid "Invalid text field."
+msgstr "Campo de texto no válido."
+
+msgid "KPairs settings"
+msgstr "Configuración de KPairs"
+
+msgid "Label (up to 8 characters)"
+msgstr "Etiqueta (hasta 8 caracteres)"
+
+msgid "Language"
+msgstr "Idioma"
+
+msgid "Library file exceeds 16 MiB."
+msgstr "El archivo de la biblioteca supera los 16 MiB."
+
+msgid "Library file:"
+msgstr "Archivo de la biblioteca:"
+
+msgid "Library limit exceeded."
+msgstr "Se ha superado el límite de la biblioteca."
+
+msgid "License (GPL-3.0-or-later)"
+msgstr "Licencia (GPL-3.0-or-later)"
+
+msgid "Line"
+msgstr "Línea"
+
+msgid "Local statistics only. No data is sent."
+msgstr "Solo estadísticas locales. No se envía ningún dato."
+
+msgid "Matches: "
+msgstr "Coincidencias: "
+
+msgid "Multiple entries are to be separated by semicolon (;)"
+msgstr "Separa las entradas con punto y coma (;)"
+
+msgid "Name"
+msgstr "Nombre"
+
+msgid "Name (optional)"
+msgstr "Nombre (opcional)"
+
+msgid "No changes applied. First 100 matches:"
+msgstr "No se han aplicado cambios. Primeras 100 coincidencias:"
+
+msgid "No colour"
+msgstr "Sin color"
+
+msgid "No directory filter"
+msgstr "Sin filtro de carpeta"
+
+msgid "No filename filter"
+msgstr "Sin filtro de nombre de archivo"
+
+msgid "No results"
+msgstr "Sin resultados"
+
+msgid "None"
+msgstr "Ninguna"
+
+msgid "Normal"
+msgstr "Normal"
+
+msgid "Operation failed; see error message."
+msgstr "La operación ha fallado; consulta el mensaje de error."
+
+msgid "Pair executions: "
+msgstr "Ejecuciones de pares: "
+
+msgid "Pairs"
+msgstr "Pares"
+
+msgid "Pairs: "
+msgstr "Pares: "
+
+msgid "Preview"
+msgstr "Vista previa"
+
+msgid "Recursive"
+msgstr "Incluir subcarpetas"
+
+msgid "Recursive directory"
+msgstr "Carpeta y subcarpetas"
+
+msgid "Regex"
+msgstr "Regex"
+
+msgid "Regex engine reported an error."
+msgstr "El motor de expresiones regulares ha indicado un error."
+
+msgid "Remove from Favourites"
+msgstr "Quitar de favoritos"
+
+msgid "Replace all"
+msgstr "Sustituir todo"
+
+msgid "Replace with (empty = delete matches)"
+msgstr "Sustituir por (vacío = eliminar coincidencias)"
+
+msgid "Replacement completed, but statistics could not be saved."
+msgstr "Sustitución completada, pero no se han podido guardar las estadísticas."
+
+msgid "Replacement preview"
+msgstr "Vista previa de sustitución"
+
+msgid "Report"
+msgstr "Informe"
+
+msgid "Restore defaults"
+msgstr "Restablecer valores"
+
+msgid "Save"
+msgstr "Guardar"
+
+msgid "Scope"
+msgstr "Ámbito"
+
+msgid "Search mode"
+msgstr "Modo de búsqueda"
+
+msgid "Search name, description, find, replace"
+msgstr "Buscar en nombre, descripción, búsqueda y sustitución"
+
+msgid "Select text first, or choose Whole document."
+msgstr "Selecciona texto primero o elige Todo el documento."
+
+msgid "Selection only"
+msgstr "Solo selección"
+
+msgid "Settings"
+msgstr "Configuración"
+
+msgid "Show all (ignore file and directory filters)"
+msgstr "Mostrar todo (ignorar filtros de archivo y carpeta)"
+
+msgid "Show favourites also in Pairs"
+msgstr "Mostrar favoritos también en Pares"
+
+msgid "Show flags on list"
+msgstr "Mostrar indicadores en la lista"
+
+msgid "Show only for"
+msgstr "Mostrar solo para"
+
+msgid "Simple import"
+msgstr "Importación sencilla"
+
+msgid "Simple import..."
+msgstr "Importación sencilla..."
+
+msgid "Statistics"
+msgstr "Estadísticas"
+
+msgid "Strings replaced: "
+msgstr "Textos sustituidos: "
+
+msgid "Temporary scope"
+msgstr "Ámbito temporal"
+
+msgid "Text colour..."
+msgstr "Color del texto..."
+
+msgid "The document changed. Run the operation again."
+msgstr "El documento ha cambiado. Ejecuta de nuevo la operación."
+
+msgid "The document is read-only."
+msgstr "El documento es de solo lectura."
+
+msgid "This group was deleted."
+msgstr "Se ha eliminado este grupo."
+
+msgid "This pair was deleted."
+msgstr "Se ha eliminado este par."
+
+msgid "This version supports documents up to 32 MiB."
+msgstr "Esta versión admite documentos de hasta 32 MiB."
+
+msgid "Too many pairs."
+msgstr "Demasiados pares."
+
+msgid "Top 10 by executions"
+msgstr "Los 10 más ejecutados"
+
+msgid "Top 10 by strings replaced"
+msgstr "Los 10 con más sustituciones"
+
+msgid "Ungrouped"
+msgstr "Sin grupo"
+
+msgid "Unknown group."
+msgstr "Grupo desconocido."
+
+msgid "Unsupported library version."
+msgstr "Versión de biblioteca no compatible."
+
+msgid "Use count: "
+msgstr "Número de usos: "
+
+msgid "Use group setting"
+msgstr "Usar configuración del grupo"
+
+msgid "Use one normal text selection."
+msgstr "Usa una sola selección de texto normal."
+
+msgid "Use pair settings"
+msgstr "Usar configuración del par"
+
+msgid "Whole document"
+msgstr "Todo el documento"
+
+msgid "Show KPairs"
+msgstr "Mostrar KPairs"
+
+msgid "Operations"
+msgstr "Operaciones"
+
+msgid "Add operation"
+msgstr "Añadir operación"
+
+msgid "Up"
+msgstr "Subir"
+
+msgid "Down"
+msgstr "Bajar"
+
+msgid "Remove"
+msgstr "Quitar"
+
+msgid "Multiple operations"
+msgstr "Varias operaciones"
+
+msgid "Single operation"
+msgstr "Una operación"
+
+msgid "Operation "
+msgstr "Operación "
+
+msgid "Final result (shortened). No changes applied."
+msgstr "Resultado final (abreviado). No se han aplicado cambios."
+
+msgid "Invalid operation."
+msgstr "Operación no válida."
+
+msgid "A pair supports up to 100 operations."
+msgstr "Un par admite hasta 100 operaciones."
+
+msgid "Operation is too large. No changes were applied."
+msgstr "La operación es demasiado grande. No se han aplicado cambios."

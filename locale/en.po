@@ -1,0 +1,512 @@
+msgid ""
+msgstr "Project-Id-Version: KPairs 0.3.1\nLanguage: en\nContent-Type: text/plain; charset=UTF-8\n"
+
+msgid " matches (preview)."
+msgstr " matches (preview)."
+
+msgid " replacements. Ctrl+Z to undo."
+msgstr " replacements. Ctrl+Z to undo."
+
+msgid "About"
+msgstr "About"
+
+msgid "About KPairs"
+msgstr "About KPairs"
+
+msgid "Action on double click"
+msgstr "Action on double click"
+
+msgid "Add"
+msgstr "Add"
+
+msgid "Add directory"
+msgstr "Add directory"
+
+msgid "Add to Favourites"
+msgstr "Add to Favourites"
+
+msgid "After: "
+msgstr "After: "
+
+msgid "Automatic"
+msgstr "Automatic"
+
+msgid "Background..."
+msgstr "Background..."
+
+msgid "Beep on complete"
+msgstr "Beep on complete"
+
+msgid "Before: "
+msgstr "Before: "
+
+msgid "Calculating replacements..."
+msgstr "Calculating replacements..."
+
+msgid "Cancel"
+msgstr "Cancel"
+
+msgid "Cannot access clipboard data."
+msgstr "Cannot access clipboard data."
+
+msgid "Cannot allocate clipboard data."
+msgstr "Cannot allocate clipboard data."
+
+msgid "Cannot copy report."
+msgstr "Cannot copy report."
+
+msgid "Cannot create dialog."
+msgstr "Cannot create dialog."
+
+msgid "Cannot create library panel."
+msgstr "Cannot create library panel."
+
+msgid "Cannot load licence."
+msgstr "Cannot load licence."
+
+msgid "Cannot locate plugin configuration directory."
+msgstr "Cannot locate plugin configuration directory."
+
+msgid "Cannot open clipboard."
+msgstr "Cannot open clipboard."
+
+msgid "Cannot open directory picker."
+msgstr "Cannot open directory picker."
+
+msgid "Cannot open library file for writing."
+msgstr "Cannot open library file for writing."
+
+msgid "Cannot read import file, or file is too large."
+msgstr "Cannot read import file, or file is too large."
+
+msgid "Cannot read library file."
+msgstr "Cannot read library file."
+
+msgid "Cannot replace library file. Check directory permissions."
+msgstr "Cannot replace library file. Check directory permissions."
+
+msgid "Cannot write library file."
+msgstr "Cannot write library file."
+
+msgid "Case sensitivity"
+msgstr "Case sensitivity"
+
+msgid "Case-sensitive"
+msgstr "Case-sensitive"
+
+msgid "Close"
+msgstr "Close"
+
+msgid "Colour..."
+msgstr "Colour..."
+
+msgid "Copy report to clipboard"
+msgstr "Copy report to clipboard"
+
+msgid "Date"
+msgstr "Date"
+
+msgid "Delete"
+msgstr "Delete"
+
+msgid "Delete this group? Its pairs will keep their current settings."
+msgstr "Delete this group? Its pairs will keep their current settings."
+
+msgid "Delete this pair?"
+msgstr "Delete this pair?"
+
+msgid "Description (search keywords / notes)"
+msgstr "Description (search keywords / notes)"
+
+msgid "Directory"
+msgstr "Directory"
+
+msgid "Directory filter"
+msgstr "Directory filter"
+
+msgid "Display always"
+msgstr "Display always"
+
+msgid "Display always shows default values too."
+msgstr "Display always shows default values too."
+
+msgid "Duplicate"
+msgstr "Duplicate"
+
+msgid "Duplicate group identifier."
+msgstr "Duplicate group identifier."
+
+msgid "Duplicate pair identifier."
+msgstr "Duplicate pair identifier."
+
+msgid "Edit"
+msgstr "Edit"
+
+msgid "Edit group"
+msgstr "Edit group"
+
+msgid "Edit pair"
+msgstr "Edit pair"
+
+msgid "Exact directory"
+msgstr "Exact directory"
+
+msgid "Execute replace"
+msgstr "Execute replace"
+
+msgid "Export JSON"
+msgstr "Export JSON"
+
+msgid "Export JSON..."
+msgstr "Export JSON..."
+
+msgid "Extended"
+msgstr "Extended"
+
+msgid "Favourite"
+msgstr "Favourite"
+
+msgid "Favourites"
+msgstr "Favourites"
+
+msgid "Filename filter"
+msgstr "Filename filter"
+
+msgid "Filename mask"
+msgstr "Filename mask"
+
+msgid "Find"
+msgstr "Find"
+
+msgid "Find and replace library for Notepad++"
+msgstr "Find and replace library for Notepad++"
+
+msgid "Find must not be empty."
+msgstr "Find must not be empty."
+
+msgid "Flag Guide"
+msgstr "Flag Guide"
+
+msgid "Flag appearance"
+msgstr "Flag appearance"
+
+msgid "Flag appearance..."
+msgstr "Flag appearance..."
+
+msgid "Flag variant"
+msgstr "Flag variant"
+
+msgid "Gather usage statistics (local only; never sent)"
+msgstr "Gather usage statistics (local only; never sent)"
+
+msgid "Generated with ChatGPT - GPT-6 Astra"
+msgstr "Generated with ChatGPT - GPT-6 Astra"
+
+msgid "Group"
+msgstr "Group"
+
+msgid "Group display"
+msgstr "Group display"
+
+msgid "Group name"
+msgstr "Group name"
+
+msgid "Group name must not be empty."
+msgstr "Group name must not be empty."
+
+msgid "Groups"
+msgstr "Groups"
+
+msgid "Groups..."
+msgstr "Groups..."
+
+msgid "Idea, requirements and interface: Krzysztof Blachnicki"
+msgstr "Idea, requirements and interface: Krzysztof Blachnicki"
+
+msgid "Ignore case"
+msgstr "Ignore case"
+
+msgid "Import"
+msgstr "Import"
+
+msgid "Import (simple format)"
+msgstr "Import (simple format)"
+
+msgid "Import JSON"
+msgstr "Import JSON"
+
+msgid "Import JSON..."
+msgstr "Import JSON..."
+
+msgid "Import as"
+msgstr "Import as"
+
+msgid "Imported pairs: "
+msgstr "Imported pairs: "
+
+msgid "Invalid flag appearance."
+msgstr "Invalid flag appearance."
+
+msgid "Invalid library settings."
+msgstr "Invalid library settings."
+
+msgid "Invalid regular expression."
+msgstr "Invalid regular expression."
+
+msgid "Invalid replacement expression."
+msgstr "Invalid replacement expression."
+
+msgid "Invalid settings."
+msgstr "Invalid settings."
+
+msgid "Invalid text encoding."
+msgstr "Invalid text encoding."
+
+msgid "Invalid text field."
+msgstr "Invalid text field."
+
+msgid "KPairs settings"
+msgstr "KPairs settings"
+
+msgid "Label (up to 8 characters)"
+msgstr "Label (up to 8 characters)"
+
+msgid "Language"
+msgstr "Language"
+
+msgid "Library file exceeds 16 MiB."
+msgstr "Library file exceeds 16 MiB."
+
+msgid "Library file:"
+msgstr "Library file:"
+
+msgid "Library limit exceeded."
+msgstr "Library limit exceeded."
+
+msgid "License (GPL-3.0-or-later)"
+msgstr "License (GPL-3.0-or-later)"
+
+msgid "Line"
+msgstr "Line"
+
+msgid "Local statistics only. No data is sent."
+msgstr "Local statistics only. No data is sent."
+
+msgid "Matches: "
+msgstr "Matches: "
+
+msgid "Multiple entries are to be separated by semicolon (;)"
+msgstr "Multiple entries are to be separated by semicolon (;)"
+
+msgid "Name"
+msgstr "Name"
+
+msgid "Name (optional)"
+msgstr "Name (optional)"
+
+msgid "No changes applied. First 100 matches:"
+msgstr "No changes applied. First 100 matches:"
+
+msgid "No colour"
+msgstr "No colour"
+
+msgid "No directory filter"
+msgstr "No directory filter"
+
+msgid "No filename filter"
+msgstr "No filename filter"
+
+msgid "No results"
+msgstr "No results"
+
+msgid "None"
+msgstr "None"
+
+msgid "Normal"
+msgstr "Normal"
+
+msgid "Operation failed; see error message."
+msgstr "Operation failed; see error message."
+
+msgid "Pair executions: "
+msgstr "Pair executions: "
+
+msgid "Pairs"
+msgstr "Pairs"
+
+msgid "Pairs: "
+msgstr "Pairs: "
+
+msgid "Preview"
+msgstr "Preview"
+
+msgid "Recursive"
+msgstr "Recursive"
+
+msgid "Recursive directory"
+msgstr "Recursive directory"
+
+msgid "Regex"
+msgstr "Regex"
+
+msgid "Regex engine reported an error."
+msgstr "Regex engine reported an error."
+
+msgid "Remove from Favourites"
+msgstr "Remove from Favourites"
+
+msgid "Replace all"
+msgstr "Replace all"
+
+msgid "Replace with (empty = delete matches)"
+msgstr "Replace with (empty = delete matches)"
+
+msgid "Replacement completed, but statistics could not be saved."
+msgstr "Replacement completed, but statistics could not be saved."
+
+msgid "Replacement preview"
+msgstr "Replacement preview"
+
+msgid "Report"
+msgstr "Report"
+
+msgid "Restore defaults"
+msgstr "Restore defaults"
+
+msgid "Save"
+msgstr "Save"
+
+msgid "Scope"
+msgstr "Scope"
+
+msgid "Search mode"
+msgstr "Search mode"
+
+msgid "Search name, description, find, replace"
+msgstr "Search name, description, find, replace"
+
+msgid "Select text first, or choose Whole document."
+msgstr "Select text first, or choose Whole document."
+
+msgid "Selection only"
+msgstr "Selection only"
+
+msgid "Settings"
+msgstr "Settings"
+
+msgid "Show all (ignore file and directory filters)"
+msgstr "Show all (ignore file and directory filters)"
+
+msgid "Show favourites also in Pairs"
+msgstr "Show favourites also in Pairs"
+
+msgid "Show flags on list"
+msgstr "Show flags on list"
+
+msgid "Show only for"
+msgstr "Show only for"
+
+msgid "Simple import"
+msgstr "Simple import"
+
+msgid "Simple import..."
+msgstr "Simple import..."
+
+msgid "Statistics"
+msgstr "Statistics"
+
+msgid "Strings replaced: "
+msgstr "Strings replaced: "
+
+msgid "Temporary scope"
+msgstr "Temporary scope"
+
+msgid "Text colour..."
+msgstr "Text colour..."
+
+msgid "The document changed. Run the operation again."
+msgstr "The document changed. Run the operation again."
+
+msgid "The document is read-only."
+msgstr "The document is read-only."
+
+msgid "This group was deleted."
+msgstr "This group was deleted."
+
+msgid "This pair was deleted."
+msgstr "This pair was deleted."
+
+msgid "This version supports documents up to 32 MiB."
+msgstr "This version supports documents up to 32 MiB."
+
+msgid "Too many pairs."
+msgstr "Too many pairs."
+
+msgid "Top 10 by executions"
+msgstr "Top 10 by executions"
+
+msgid "Top 10 by strings replaced"
+msgstr "Top 10 by strings replaced"
+
+msgid "Ungrouped"
+msgstr "Ungrouped"
+
+msgid "Unknown group."
+msgstr "Unknown group."
+
+msgid "Unsupported library version."
+msgstr "Unsupported library version."
+
+msgid "Use count: "
+msgstr "Use count: "
+
+msgid "Use group setting"
+msgstr "Use group setting"
+
+msgid "Use one normal text selection."
+msgstr "Use one normal text selection."
+
+msgid "Use pair settings"
+msgstr "Use pair settings"
+
+msgid "Whole document"
+msgstr "Whole document"
+
+msgid "Show KPairs"
+msgstr "Show KPairs"
+
+msgid "Operations"
+msgstr "Operations"
+
+msgid "Add operation"
+msgstr "Add operation"
+
+msgid "Up"
+msgstr "Up"
+
+msgid "Down"
+msgstr "Down"
+
+msgid "Remove"
+msgstr "Remove"
+
+msgid "Multiple operations"
+msgstr "Multiple operations"
+
+msgid "Single operation"
+msgstr "Single operation"
+
+msgid "Operation "
+msgstr "Operation "
+
+msgid "Final result (shortened). No changes applied."
+msgstr "Final result (shortened). No changes applied."
+
+msgid "Invalid operation."
+msgstr "Invalid operation."
+
+msgid "A pair supports up to 100 operations."
+msgstr "A pair supports up to 100 operations."
+
+msgid "Operation is too large. No changes were applied."
+msgstr "Operation is too large. No changes were applied."

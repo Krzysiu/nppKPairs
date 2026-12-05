@@ -1,10 +1,10 @@
 {
   "folder-name": "KPairs",
   "display-name": "KPairs",
-  "version": "0.3",
+  "version": "0.3.1",
   "npp-compatible-versions": "[8.9.8.1,]",
-  "id": "4b7f3206a2fcd9750d18ef61e576273789c7e31c52514152ddd9822b52c21a24",
-  "repository": "https://github.com/Krzysiu/nppKPairs/releases/download/v0.3/KPairs-0.3-plugins-admin-x64.zip",
+  "id": "a4d98e040059b9e561656018af0218df11028e451b0469b500a65380e677cdca",
+  "repository": "https://github.com/Krzysiu/nppKPairs/releases/download/v0.3.1/KPairs-0.3.1-plugins-admin-x64.zip",
   "description": "A configurable find-and-replace library with groups, previews, favourites and Normal, Extended and Regex modes.",
   "author": "Krzysztof Blachnicki",
   "homepage": "https://github.com/Krzysiu/nppKPairs"

@@ -250,7 +250,7 @@ struct Library {
     std::string language = "auto";
     uint64_t executions = 0, replacements = 0;
     std::array<bool, 6> flagVisible{true, true, true, true, true, true},
-        flagAlways{false, false, false, false, false, false};
+        flagAlways{true, true, true, true, true, true};
     std::vector<Flag> flags = defaultFlags();
 };
 inline json encode(const Library &l) {
@@ -272,6 +272,7 @@ inline json encode(const Library &l) {
             {"replacements", l.replacements},
             {"flagVisible", l.flagVisible},
             {"flagAlways", l.flagAlways},
+            {"flagDisplayVersion", 1},
             {"flags", l.flags}};
 }
 inline Library decode(const json &j) {
@@ -304,6 +305,8 @@ inline Library decode(const json &j) {
                 for (size_t i = 0; i < values.size(); ++i)
                     target[i] = values[i];
             }
+        if (j.value("flagDisplayVersion", 0) < 1)
+            l.flagAlways.fill(true);
         l.flags = j.value("flags", defaultFlags());
         if (l.flags.size() == 12) {
             auto defaults = defaultFlags();

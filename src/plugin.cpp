@@ -1131,6 +1131,8 @@ INT_PTR CALLBACK settingsProc(HWND h, UINT m, WPARAM w, LPARAM l) {
                 auto &code = locale.available[i];
                 names.push_back(code == "auto" ? tr(L"Automatic")
                                 : code == "en" ? L"English"
+                                : code == "de" ? L"Deutsch"
+                                : code == "es" ? L"Español"
                                 : code == "pl" ? L"Polski"
                                                : wide(code));
                 if (code == library.language)
@@ -1616,7 +1618,7 @@ LRESULT drawList(NMLVCUSTOMDRAW *d) {
     int total = 0;
     auto v = variants(p);
     if (library.showFlags)
-        for (int family = 0; family < 6; ++family)
+        for (int family : {4, 0, 1, 2, 3, 5})
             if (library.flagVisible[family] &&
                 (library.flagAlways[family] || v[family] != defaultVariants[family])) {
                 auto &f = library.flags[v[family]];

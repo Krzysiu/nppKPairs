@@ -38,7 +38,7 @@ The DLL is in `build-vs\Release\KPairs.dll`.
 
 ### Install the plugin
 
-Close Notepad++. Extract the **KPairs** folder from **KPairs-0.3-x64.zip** into your Notepad++ **plugins** directory.
+Close Notepad++. Extract the **KPairs** folder from **KPairs-0.3.1-x64.zip** into your Notepad++ **plugins** directory.
 
 The resulting layout must be:
 
@@ -52,7 +52,7 @@ If your archive tool creates an extra folder named after the ZIP, move the **KPa
 Restart Notepad++ and open **Plugins → KPairs → Show KPairs**. Binary packages contain the plugin, translations and documentation; the src package contains the source and build files.
 
 ### Tested with
-Tested with **Notepad++ 8.9.8.1 (64-bit)** on Windows. Automated tests cover replacement modes, selection boundaries, undo, preview, groups, search, favourites, import, statistics, translations and panel layout: 55 model assertions and 50 checks inside Notepad++. Wine has not been tested.
+Tested with **Notepad++ 8.9.8.1 (64-bit)** on Windows. Automated tests cover replacement modes, selection boundaries, undo, preview, groups, search, favourites, import, statistics, translations and panel layout: 61 model assertions and 50 checks inside Notepad++. Wine has not been tested.
 
 ## Usage
 
@@ -184,7 +184,7 @@ Tags after the pair name show its effective settings:
 | S / W | Selection only / Whole document |
 | 1 / M | Single / multiple operations |
 
-In Settings, enable **Show flags on list** and choose which flags to show. Normally a flag appears only when it differs from the application default. **Display always** also shows its default state. For example, CI is the default: without Display always, only CS appears.
+In Settings, enable **Show flags on list** and choose which flags to show. All enabled flags show their state by default, including **S** for Selection only and **W** for Whole document. Scope appears first. Uncheck **Display always** for a flag to hide its default state; for example, hiding the default CI state leaves only CS visible. Updating from an earlier version enables Display always once; subsequent choices are saved.
 
 **Flag appearance…** changes each tag's text and colours. **Flag Guide** explains the current tags. The scope flag includes any Temporary scope override.
 
@@ -212,7 +212,7 @@ The pair editor shows Use count, and Settings shows the number of saved pairs. L
 
 ## Translations
 
-**English and Polish are available.** KPairs automatically checks its locale files and selects a matching language, falling back to English. You can override the language in Settings.
+**English, Polish, German and Spanish are available.** KPairs automatically checks its locale files and selects a matching language, falling back to English. Choose **Plugins → KPairs → Settings → Language** to select English, Polski, Deutsch or Español, or keep Automatic to use your Windows language.
 
 To add a translation, translate the gettext `.pot` template into a `.po` file and compile it to `.mo` with Poedit or gettext. Place it at `locale/<language>/LC_MESSAGES/KPairs.mo` beside the plugin and restart Notepad++. Available language files are detected automatically.
 
